@@ -57,6 +57,7 @@
   - Các dự án đang được bảo trì, phát triển, ổn định.
     - [Hệ thống Trading và Bot trade Exness.](https://github.com/phucoding286/trading-algorithm-by-phu-1stimeframe) (Created by Phu)
     - [Hệ thống Trading dùng Deep Learning V1.](https://github.com/phucoding286/deep-learning-investor-algorithm/tree/main) (Created by Phu)
+    - [Hệ thống Trading dùng Deep Learning V2.](https://github.com/phucoding286/deep-learning-investor-algorithm-v2) (Created by Phu)
   - Các dự án không được phát triển nữa.
     - [Công cụ TDS/Golike Facebook](https://github.com/phucoding286/golike-facebook-tool) (`NetCode: MEMUNET`) (Created by Phu)
     - [Bộ công cụ tài chính, tín hiệu giao dịch.](https://github.com/phucoding286/finance-algo) (Created by Phu)
